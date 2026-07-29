@@ -1,6 +1,9 @@
 numpy
 pandas
 matplotlib
-sckit-learn
+scikit-learn
 streamlit
 seaborn
+joblib
+nltk
+textblob
